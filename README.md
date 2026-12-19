@@ -1,44 +1,97 @@
-# OverClocked Lite V1
+<div align="center">
 
-Tune MSI App Player and BlueStacks for your hardware while keeping your emulator FPS settings unchanged.
+<img src="images/logo.png" width="136" alt="OverClocked">
 
-[![Download OverClocked Lite for Windows](https://img.shields.io/badge/Download_for_Windows-EXE-16834b?style=for-the-badge&labelColor=161b22)](https://github.com/Jeroo007/OverClocked-Lite-Updates/releases/download/v2.14.0.0/OverClocked-Lite-2.14.0.0.exe)
+# OverClocked Lite <sup>V1</sup>
 
-**[Download the Windows installer (.exe)](https://github.com/Jeroo007/OverClocked-Lite-Updates/releases/download/v2.14.0.0/OverClocked-Lite-2.14.0.0.exe)** · Windows x64 · 92.7 MiB · Version **2.14.0.0**
+**Performance profiles for MSI App Player and BlueStacks**
 
-[Release details](https://github.com/Jeroo007/OverClocked-Lite-Updates/releases/latest) · [Signed update notice](https://github.com/Jeroo007/OverClocked-Lite-Updates/releases/latest/download/lite.json) · [Discord support](https://discord.com/invite/ovcc)
+Tune CPU, memory and graphics for your PC. Keep your emulator FPS settings.
 
-## Get started
+[![Download OverClocked Lite for Windows x64](https://img.shields.io/badge/Download_for_Windows-EXE-EBEDF1?style=for-the-badge&labelColor=191B20&logo=windows&logoColor=white)](https://github.com/Jeroo007/OverClocked-Lite-Updates/releases/download/v2.14.1.0/OverClocked-Lite-2.14.1.0.exe)
+[![Join the OverClocked Discord](https://img.shields.io/badge/Discord-24272D?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/invite/ovcc)
 
-1. Download the installer above. The EXE is the only file you need.
-2. If Lite is running, right-click its system tray icon and select **Quit** before running setup.
-3. Open Lite and sign in. To create an offline account, enter your license key.
-4. Select your emulator and review the recommended settings before choosing **Apply profile**.
+[**Windows x64 installer**](https://github.com/Jeroo007/OverClocked-Lite-Updates/releases/download/v2.14.1.0/OverClocked-Lite-2.14.1.0.exe) &nbsp; · &nbsp; **2.14.1.0** &nbsp; · &nbsp; 92.7 MiB &nbsp; · &nbsp; [Release notes](https://github.com/Jeroo007/OverClocked-Lite-Updates/releases/latest)
 
-Already installed? Open **Settings → Check for updates**. If your version cannot connect, use the installer above to upgrade.
+<br>
 
-## What’s included
+<a href="images/dashboard.png"><img src="images/dashboard.png" width="100%" alt="Dark dashboard showing the emulator selector, performance profile, mini player and live system usage"></a>
 
-| Feature | What you can do |
-| --- | --- |
-| Performance profiles | Review CPU, memory and GPU recommendations. Configure Process Lasso and ParkControl. |
-| OverTunes | Play music and control playback from the dashboard. |
-| Discord Rich Presence | Choose whether Lite appears on your Discord profile. |
-| Desktop settings | Switch themes, enable tray startup and create a Windows restore point. |
+</div>
+
+## Inside Lite
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**OverTunes**
+
+Play local tracks or add a link. Pause or skip from the dashboard without leaving your profile.
+
+<a href="images/music.png"><img src="images/music.png" width="100%" alt="OverTunes player and queue in dark mode"></a>
+
+</td>
+<td width="50%" valign="top">
+
+**Light and dark modes**
+
+Choose a theme, control Discord Rich Presence, and decide whether Lite starts in the tray.
+
+<a href="images/settings.png"><img src="images/settings.png" width="100%" alt="Appearance, Discord, updates and recovery settings in light mode"></a>
+
+</td>
+</tr>
+</table>
+
+## Your first profile
+
+<table>
+<tr>
+<td width="57%" valign="middle">
+
+**01 &nbsp; Install Lite**  
+[Download the EXE](https://github.com/Jeroo007/OverClocked-Lite-Updates/releases/download/v2.14.1.0/OverClocked-Lite-2.14.1.0.exe) and run setup. Sign in or create an offline account with your license key.
+
+**02 &nbsp; Review the settings**  
+Select your emulator, then choose **Check profile**. You can create a Windows restore point in Settings first.
+
+**03 &nbsp; Apply your profile**  
+Close the emulator and select **Apply profile**. Review the changes before approving administrator access. Lite installs Process Lasso and ParkControl if needed.
+
+</td>
+<td width="43%" valign="middle">
+<a href="images/profile.png"><img src="images/profile.png" width="100%" alt="Confirmation dialog for CPU, RAM and dedicated graphics changes"></a>
+</td>
+</tr>
+</table>
 
 <details>
-<summary>Verify the installer</summary>
+<summary><strong>How do I update Lite?</strong></summary>
 
-The installer uses a local signing certificate, so Windows may display an unknown publisher warning. Compare the downloaded file’s SHA-256 hash with the value below. If the values differ, do not run the file.
+Open **Settings → Check for updates**. If your version cannot connect, right-click Lite in the system tray, select **Quit**, then run the [latest installer](https://github.com/Jeroo007/OverClocked-Lite-Updates/releases/download/v2.14.1.0/OverClocked-Lite-2.14.1.0.exe). Your account and settings are kept.
 
-**OverClocked-Lite-2.14.0.0.exe**
+</details>
 
-`AD1B593A7AA5D957C506C648BC6337D8E703FC47AFD6A25728EFE0BD6D615869`
+<details>
+<summary><strong>Verify the Windows installer</strong></summary>
+
+Lite uses a local signing certificate. Windows may show an unknown publisher warning. Compare the SHA-256 of your download with the value below. If it differs, do not run the file.
+
+**OverClocked-Lite-2.14.1.0.exe**
+
+`DB1972F8D1902A931F3AD0D5857870EF7E4D1C2339D470151BA55742337CB418`
+
+[Signed update notice](https://github.com/Jeroo007/OverClocked-Lite-Updates/releases/latest/download/lite.json)
 
 </details>
 
 ---
 
-[Website](https://overclocked-one.vercel.app/) · [Discord](https://discord.com/invite/ovcc) · [Instagram](https://www.instagram.com/overclocked.official/) · [YouTube](https://www.youtube.com/@FlashAura1)
+<div align="center">
 
-Developed by **Zayn & Altego**
+[**Website**](https://overclocked-one.vercel.app/) &nbsp; / &nbsp; [**Discord**](https://discord.com/invite/ovcc) &nbsp; / &nbsp; [**Instagram**](https://www.instagram.com/overclocked.official/) &nbsp; / &nbsp; [**YouTube**](https://www.youtube.com/@FlashAura1)
+
+<sub>Developed by <strong>Zayn &amp; Altego</strong></sub>
+
+</div>
