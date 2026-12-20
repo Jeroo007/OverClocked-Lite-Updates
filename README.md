@@ -19,7 +19,7 @@ Tune CPU, memory and graphics for your PC. Keep your emulator FPS settings.
 
 </div>
 
-## Inside Lite
+## Inside Lite · 2.15.3.0
 
 <table>
 <tr>
@@ -27,16 +27,16 @@ Tune CPU, memory and graphics for your PC. Keep your emulator FPS settings.
 
 **OverTunes**
 
-Play local tracks or add a link. Pause or skip from the dashboard without leaving your profile.
+Queue local files or paste a link. Loop the queue, repeat one track, or skip ahead from the dashboard.
 
-<a href="images/music.png"><img src="images/music.png" width="100%" alt="OverTunes player and queue in dark mode"></a>
+<a href="images/music.png"><img src="images/music.png" width="100%" alt="OverTunes playing a demo track with the volume slider, repeat controls and four-track queue"></a>
 
 </td>
 <td width="50%" valign="top">
 
 **Light and dark modes**
 
-Choose a theme, control Discord Rich Presence, and decide whether Lite starts in the tray.
+Switch themes, turn off animations, manage Discord Rich Presence, and check for updates.
 
 <a href="images/settings.png"><img src="images/settings.png" width="100%" alt="Appearance, Discord, updates and recovery settings in light mode"></a>
 
