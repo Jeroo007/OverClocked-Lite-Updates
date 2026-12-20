@@ -21,6 +21,19 @@ Tune CPU, memory and graphics for your PC. Keep your emulator FPS settings.
 
 ## Inside Lite · 1.0.0
 
+**Already on V1?** Open **Settings → Check for updates**. Older copies may show **2.17.0.0** for the transition to **1.0.0**. The new version badge sits next to the Lite logo.
+
+| Feature | What you can do |
+| --- | --- |
+| Emulator profiles | Select an installed MSI App Player or BlueStacks version. Review suggested CPU, RAM and GPU settings before applying them. |
+| Live dashboard | Watch CPU utilization, available memory and emulator status. Launch the selected emulator or export a profile report. |
+| OverTunes | Add files, folders or links. Search for a song, shuffle tracks, repeat one or loop the queue. Pause and skip from the mini player. |
+| Windows integration | Start in the tray, reopen the same window from the taskbar and turn Discord Rich Presence on or off. |
+| Recovery and updates | Request a Windows restore point, open System Protection and check for signed updates. |
+| Offline accounts | Register with a PC-bound key and stay signed in until you sign out. |
+
+### Explore the app
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -39,6 +52,29 @@ OverTunes looks up the next online track while your music plays. Loop the queue,
 Choose Dark, Light, Purple, or Red. Turn off animations, manage Discord Rich Presence, and check for updates.
 
 <a href="images/settings.png"><img src="images/settings.png" width="100%" alt="Appearance, Discord, updates and recovery settings in the Red theme"></a>
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Quick tour**
+
+Learn where to check a profile and control playback. Replay the tour from Settings at any time.
+
+<a href="images/tour.png"><img src="images/tour.png" width="100%" alt="Quick tour welcome screen in Dark mode"></a>
+
+</td>
+<td width="50%" valign="top">
+
+**Help and troubleshooting**
+
+Find the usage guide, privacy information and steps for checking Windows restore points.
+
+<a href="images/help.png"><img src="images/help.png" width="100%" alt="Help and troubleshooting in Light mode"></a>
 
 </td>
 </tr>
