@@ -15,11 +15,11 @@ Tune CPU, memory and graphics for your PC. Keep your emulator FPS settings.
 
 <br>
 
-<a href="images/dashboard.png"><img src="images/dashboard.png" width="100%" alt="Dark dashboard showing the emulator selector, performance profile, mini player and live system usage"></a>
+<a href="images/dashboard.png"><img src="images/dashboard.png" width="100%" alt="Purple dashboard showing the emulator selector, performance profile, mini player and live system usage"></a>
 
 </div>
 
-## Inside Lite · 2.15.3.0
+## Inside Lite · 2.15.4.0
 
 <table>
 <tr>
@@ -27,18 +27,18 @@ Tune CPU, memory and graphics for your PC. Keep your emulator FPS settings.
 
 **OverTunes**
 
-Queue local files or paste a link. Loop the queue, repeat one track, or skip ahead from the dashboard.
+OverTunes looks up the next online track while your music plays. Loop the queue, repeat a track, or skip ahead from the dashboard.
 
 <a href="images/music.png"><img src="images/music.png" width="100%" alt="OverTunes playing a demo track with the volume slider, repeat controls and four-track queue"></a>
 
 </td>
 <td width="50%" valign="top">
 
-**Light and dark modes**
+**Four glass themes**
 
-Switch themes, turn off animations, manage Discord Rich Presence, and check for updates.
+Choose Dark, Light, Purple, or Red. Turn off animations, manage Discord Rich Presence, and check for updates.
 
-<a href="images/settings.png"><img src="images/settings.png" width="100%" alt="Appearance, Discord, updates and recovery settings in light mode"></a>
+<a href="images/settings.png"><img src="images/settings.png" width="100%" alt="Appearance, Discord, updates and recovery settings in the Red theme"></a>
 
 </td>
 </tr>
