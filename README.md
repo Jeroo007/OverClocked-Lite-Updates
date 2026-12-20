@@ -8,10 +8,10 @@
 
 Tune CPU, memory and graphics for your PC. Keep your emulator FPS settings.
 
-[![Download OverClocked Lite for Windows x64](https://img.shields.io/badge/Download_for_Windows-EXE-EBEDF1?style=for-the-badge&labelColor=191B20&logo=windows&logoColor=white)](https://github.com/Jeroo007/OverClocked-Lite-Updates/releases/download/v2.15.0.0/OverClocked-Lite-2.15.0.0.exe)
+[![Download OverClocked Lite for Windows x64](https://img.shields.io/badge/Download_for_Windows-EXE-EBEDF1?style=for-the-badge&labelColor=191B20&logo=windows&logoColor=white)](https://github.com/Jeroo007/OverClocked-Lite-Updates/releases/download/v2.15.2.0/OverClocked-Lite-2.15.2.0.exe)
 [![Join the OverClocked Discord](https://img.shields.io/badge/Discord-24272D?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/invite/ovcc)
 
-[**Windows x64 installer**](https://github.com/Jeroo007/OverClocked-Lite-Updates/releases/download/v2.15.0.0/OverClocked-Lite-2.15.0.0.exe) &nbsp; · &nbsp; **2.15.0.0** &nbsp; · &nbsp; 93.5 MiB &nbsp; · &nbsp; [Release notes](https://github.com/Jeroo007/OverClocked-Lite-Updates/releases/latest)
+[**Windows x64 installer**](https://github.com/Jeroo007/OverClocked-Lite-Updates/releases/download/v2.15.2.0/OverClocked-Lite-2.15.2.0.exe) &nbsp; · &nbsp; **2.15.2.0** &nbsp; · &nbsp; 93.7 MiB &nbsp; · &nbsp; [Release notes](https://github.com/Jeroo007/OverClocked-Lite-Updates/releases/latest)
 
 <br>
 
@@ -51,7 +51,7 @@ Choose a theme, control Discord Rich Presence, and decide whether Lite starts in
 <td width="57%" valign="middle">
 
 **01 &nbsp; Install Lite**  
-[Download the EXE](https://github.com/Jeroo007/OverClocked-Lite-Updates/releases/download/v2.15.0.0/OverClocked-Lite-2.15.0.0.exe) and run setup. Sign in or create an offline account with your license key.
+[Download the EXE](https://github.com/Jeroo007/OverClocked-Lite-Updates/releases/download/v2.15.2.0/OverClocked-Lite-2.15.2.0.exe) and run setup. Sign in or create an offline account with your license key.
 
 **02 &nbsp; Review the settings**  
 Select your emulator, then choose **Check profile**. You can create a Windows restore point in Settings first.
@@ -69,7 +69,7 @@ Close the emulator and select **Apply profile**. Review the changes before appro
 <details>
 <summary><strong>How do I update Lite?</strong></summary>
 
-Open **Settings → Check for updates**. If your version cannot connect, right-click Lite in the system tray, select **Quit**, then run the [latest installer](https://github.com/Jeroo007/OverClocked-Lite-Updates/releases/download/v2.15.0.0/OverClocked-Lite-2.15.0.0.exe). Your account and settings are kept.
+Open **Settings → Check for updates**. If your version cannot connect, right-click Lite in the system tray, select **Quit**, then run the [latest installer](https://github.com/Jeroo007/OverClocked-Lite-Updates/releases/download/v2.15.2.0/OverClocked-Lite-2.15.2.0.exe). Your account and settings are kept.
 
 </details>
 
@@ -78,9 +78,9 @@ Open **Settings → Check for updates**. If your version cannot connect, right-c
 
 Lite uses a local signing certificate. Windows may show an unknown publisher warning. Compare the SHA-256 of your download with the value below. If it differs, do not run the file.
 
-**OverClocked-Lite-2.15.0.0.exe**
+**OverClocked-Lite-2.15.2.0.exe**
 
-`EE74B3FDE455EA916B7861B41EDCC8C9BD8A9CA65EFAF7094DF1EBB3B043352E`
+`9E8BE803B03D6431D5CF6CA416C46296B26519B28F0E434DABCB8015411CC2FB`
 
 [Signed update notice](https://github.com/Jeroo007/OverClocked-Lite-Updates/releases/latest/download/lite.json)
 
