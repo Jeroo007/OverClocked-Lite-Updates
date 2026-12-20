@@ -19,7 +19,7 @@ Tune CPU, memory and graphics for your PC. Keep your emulator FPS settings.
 
 </div>
 
-## Inside Lite · 2.15.4.0
+## Inside Lite · 2.16.0.0
 
 <table>
 <tr>
